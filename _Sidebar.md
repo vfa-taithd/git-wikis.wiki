@@ -1,4 +1,4 @@
 - [Home](Home#)
 - [Introduction](Introduction#)
-- [Features of GitHub Wikis](Features of GitHub Wikis)
+- [Features of GitHub Wikis](Features-of-GitHub-Wikis)
 - Contact
