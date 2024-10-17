@@ -53,7 +53,7 @@ This will replace the current content with the selected version while preserving
   Example:
   ```markdown
   Added a section on linking between Wiki pages.
-```
+  ```
 
 - **Review Changes Regularly**: Periodically check the revision history of key pages to ensure that the content is accurate and hasn’t been unintentionally modified.
 
