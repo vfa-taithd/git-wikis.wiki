@@ -1,2 +1,22 @@
-Welcome to the git-wikis wiki!
-![d](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmicrosoft.fandom.com%2Fwiki%2FGitHub&psig=AOvVaw3IsquxxCsPvY7UYydUzBCW&ust=1729217781419000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKjv6rOslIkDFQAAAAAdAAAAABAE)
+![](https://static.wikia.nocookie.net/windows/images/0/01/GitHub_logo_2013.png/revision/latest?cb=20231201024220)
+
+# Welcome to the Git-Wikis Wiki!
+
+> [!NOTE] 
+> This wiki contains essential information about using GitHub Wikis. Make sure to check each section for valuable insights on how to create, format, and manage your documentation.
+
+A GitHub Wiki is a section within a repository where developers can share documentation for their project. It's a great place to document project details, architecture, processes, or any other helpful resources.
+
+---
+
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Features of GitHub Wikis](#features-of-github-wikis)
+- [Creating Your First Wiki Page](#creating-your-first-wiki-page)
+- [Formatting with Markdown](#formatting-with-markdown)
+- [Linking Pages and Navigation](#linking-pages-and-navigation)
+- [Version Control in Wikis](#version-control-in-wikis)
+- [Best Practices for Creating a Wiki](#best-practices-for-creating-a-wiki)
+
+---
