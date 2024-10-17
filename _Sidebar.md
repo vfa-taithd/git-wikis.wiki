@@ -5,4 +5,5 @@
 - [Formatting with Markdown](Formatting-with-Markdown)
 - [Linking Pages and Navigation](Linking-Pages-and-Navigation)
 - [Version Control in Wikis](Version-Control-in-Wikis)
+- [Collaborating on Wikis](Collaborating-on-Wikis)
 - [Best Practices for Creating a Wiki](Best-Practices-for-Creating-a-Wiki)
