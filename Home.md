@@ -17,6 +17,7 @@ A GitHub Wiki is a section within a repository where developers can share docume
 - [Formatting with Markdown](formatting-with-markdown)
 - [Linking Pages and Navigation](linking-pages-and-navigation)
 - [Version Control in Wikis](version-control-in-wikis)
+- [Collaborating on Wikis](collaborating-on-wikis)
 - [Best Practices for Creating a Wiki](best-practices-for-creating-a-wiki)
 
 ---
