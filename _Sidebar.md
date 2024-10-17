@@ -1,3 +1,4 @@
-- [Home](Home#Home)
+- [Home](Home#)
+- [Introduction](Introduction#)
 - About
 - Contact
