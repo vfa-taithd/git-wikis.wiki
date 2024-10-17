@@ -1,6 +1,6 @@
 ![](https://static.wikia.nocookie.net/windows/images/0/01/GitHub_logo_2013.png/revision/latest?cb=20231201024220)
 
-# Welcome to the Git-Wikis Wiki!
+## Welcome to the Git-Wikis Wiki!
 
 > [!NOTE] 
 > This wiki contains essential information about using GitHub Wikis. Make sure to check each section for valuable insights on how to create, format, and manage your documentation.
