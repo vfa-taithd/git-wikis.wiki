@@ -1,4 +1,8 @@
-- [Home](Home#)
-- [Introduction](Introduction#)
+- [Home](Home)
+- [Introduction](Introduction)
 - [Features of GitHub Wikis](Features-of-GitHub-Wikis)
-- Contact
+- [Creating Your First Wiki Page](Creating-Your-First-Wiki-Page)
+- [Formatting with Markdown](Formatting-with-Markdown)
+- [Linking Pages and Navigation](Linking-Pages-and-Navigation)
+- [Version Control in Wikis](Version-Control-in-Wikis)
+- [Best Practices for Creating a Wiki](Best-Practices-for-Creating-a-Wiki)
